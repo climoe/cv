@@ -9,8 +9,8 @@
     /* div */
     .identity {
         @apply w-[100rem] m-[5rem_auto_0rem];
-        @apply flex flex-row flex-2 gap-x-60;
-        @apply print:m-[0] print:p-[0] print:w-[60rem];
+        @apply flex flex-row flex-2 gap-x-100;
+        @apply print:m-0 print:p-0 print:w-[60rem];
     }
 
     /* section */
